@@ -12,7 +12,7 @@ Para garantir a integridade, a rastreabilidade e a organização de todos os art
 O repositório foi estruturado para evidenciar diretamente os artefatos obrigatórios da entrega:
 
 * `README.md` — Apresentação geral do projeto, equipe, divisão de responsabilidades e índice navegável.
-* `docs/00-historico-extensao/` — Registro histórico completo das atividades de extensão, Design Thinking, Mapas de Empatia, BMC e prototipação no Figma.
+* `docs/00-base-do-projeto/` — Registro histórico completo das atividades de extensão, Design Thinking, Mapas de Empatia, BMC e prototipação no Figma.
 * `docs/01-apresentacao-projeto/` — Descrição do problema, stakeholders e objetivos (Artefato 1).
 * `docs/02-analise-viabilidade/` — Avaliação técnica, econômica, operacional e temporal (Artefato 2).
 * `docs/03-processo-desenvolvimento/` — Justificativa da metodologia ágil e backlog inicial (Artefato 3).
